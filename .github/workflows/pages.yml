@@ -1,18 +1,19 @@
 name: Publish Repo
 
+# 索引生成改为 dpkg-deb -f 直读 + iconv 清洗，杜绝非 UTF-8 截断字节
 on:
   push:
     branches: [main]
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   deploy:
@@ -22,22 +23,56 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - run: |
-          sudo apt-get update
-          sudo apt-get install -y dpkg-dev bzip2
+
+      - name: Build index
+        run: |
+          set -e
+          rm -rf public
           mkdir -p public/debs
           touch public/.nojekyll
-          cp -f debs/*.deb public/debs/ 2>/dev/null || true
-          cp -f icon.png CydiaIcon.png public/ 2>/dev/null || true
+          find debs -maxdepth 1 -name '*.deb' -exec cp -f {} public/debs/ \;
+          [ -f icon.png ] && cp -f icon.png public/ || true
+          [ -f CydiaIcon.png ] && cp -f CydiaIcon.png public/ || true
+
           cd public
-          dpkg-scanpackages --multiversion debs /dev/null > Packages
-          gzip -n -k Packages
-          bzip2 -k Packages
-          printf 'Origin: 时间源\nLabel: 时间源\nSuite: stable\nCodename: sileo\nArchitectures: iphoneos-arm64 iphoneos-arm64e\nComponents: main\nDescription: 时间源\n' > Release
+          : > Packages
+          for f in debs/*.deb; do
+            [ -f "$f" ] || continue
+            dpkg-deb -f "$f" >> Packages
+            {
+              echo "Filename: $f"
+              echo "Size: $(stat -c%s "$f")"
+              echo "MD5sum: $(md5sum "$f" | cut -d' ' -f1)"
+              echo "SHA1: $(sha1sum "$f" | cut -d' ' -f1)"
+              echo "SHA256: $(sha256sum "$f" | cut -d' ' -f1)"
+              echo
+            } >> Packages
+          done
+
+          # 兜底：任何 control 自带的非法字节一律剔除，保证严格 UTF-8
+          iconv -f UTF-8 -t UTF-8 -c Packages > Packages.clean
+          mv -f Packages.clean Packages
+
+          gzip -nfk Packages
+          bzip2 -fk Packages
+
+          printf 'Origin: 时间源\nLabel: 时间源\nSuite: stable\nCodename: sileo\nArchitectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e\nComponents: main\nDescription: 时间源\n' > Release
           printf '<!doctype html><meta charset=utf-8><meta name=viewport content=width=device-width><title>时间源</title><h1>时间源</h1><p>添加此地址到 Sileo。</p>' > index.html
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
+
       - uses: actions/deploy-pages@v4
         id: deployment
+
+      # 把索引写回仓库，供第三方 App 通过 raw/API 读取
+      - name: Commit index to main
+        if: success()
+        run: |
+          cp public/Packages public/Packages.gz public/Packages.bz2 public/Release .
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Packages Packages.gz Packages.bz2 Release
+          git diff --cached --quiet || git commit -m "chore: update Packages index [skip ci]"
+          git push origin HEAD:main
