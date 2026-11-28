@@ -10,6 +10,7 @@ Description: 超级控制中心模块集合！
 Name: CCLess++(RootHide)
 Author: 妖刀
 SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ccless/js.json
+Priority: optional
 Filename: debs/CCLess++(RootHide)_2.1.0.1_iphoneos-arm64e.deb
 Size: 498320
 MD5sum: 4efad8acaae371573408bbf9f89d64c5
@@ -32,6 +33,7 @@ Breaks: com.rein.callbarios16-l10n
 Replaces: com.rein.callbarios16-l10n
 Provides: com.rein.callbarios16-l10n
 Pre-Depends: rootless-compat(>= 0.9)
+Priority: optional
 Filename: debs/CallBar iOS 17 汉化包-1.0.2-arm64e.deb
 Size: 11238
 MD5sum: 4297a8ae50679cde31bfe4ca8f77770e
@@ -51,6 +53,7 @@ Breaks: com.551uk.callbarios16
 Replaces: com.551uk.callbarios16
 Provides: com.551uk.callbarios16
 Pre-Depends: rootless-compat(>= 0.9)
+Priority: optional
 Filename: debs/CallBar iOS 17 稳定版-0.0.81.13-arm64e.deb
 Size: 178712
 MD5sum: 71345c53011a52c52acfcbfeede6a9df
@@ -69,6 +72,7 @@ Description: 去除弹窗/UI/长按菜单等地方的分割线，NoLine的新版
 Name: PurifyLine(RootHide)
 Author: daodao
 SileoDepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/line/js.json
+Priority: optional
 Filename: debs/PurifyLine(RootHide)_1.0.2_iphoneos-arm64e.deb
 Size: 5048
 MD5sum: dc8428eb91d9288b47ab871ca8a037b5
@@ -118,6 +122,7 @@ Author: kanuo
 dev: kanuo
 Icon: https://jimkanuo.github.io/apt-repo/depictions/icon/snapbackup.png
 SileoDepiction: https://jimkanuo.github.io/apt-repo/depictions/com.snapbackup.json
+Priority: optional
 Filename: debs/SnapBackup 备份恢复_3.8.11_iphoneos-arm64e.deb
 Size: 1253580
 MD5sum: b946c0fc2d0cbe6bc1aad1a2fc472df1
@@ -137,6 +142,7 @@ Sponsor: 搬运工
 Icon: https://chinesebuilding.club/pic/cydia.png
 Description: Two apps, full size, one swipe apart. (Cracked by spy_g)我们把 OnePlus 开创的 “全景虚拟屏”带到了iOS 上。此插件支持 iOS 15-26 无根或隐根越狱。有能力的请支持正版，没能力的自行决断！
 Pre-Depends: rootless-compat(>= 0.9)
+Priority: optional
 Filename: debs/byg.iosios.net.panoramicview_1.0.16_iphoneos-arm64e-3.deb
 Size: 2077168
 MD5sum: 27f7598e0a2ac01fbd6edd12b9a083f2
@@ -159,6 +165,7 @@ SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
 Architecture: iphoneos-arm64e
 Version: 3.3.3-3
 Installed-Size: 1216
+Priority: optional
 Filename: debs/cn.zqbb.fix120hz_3.3.3-3_iphoneos-arm64e.deb
 Size: 413408
 MD5sum: 98811b3beab76487759c0aa8a807be99
@@ -176,6 +183,7 @@ SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.bundleid
 Architecture: iphoneos-arm64e
 Version: 1.6.1-5
 Installed-Size: 10780
+Priority: optional
 Filename: debs/cn.zqbb.hello.bundleid_1.6.1-5_iphoneos-arm64e.deb
 Size: 2962200
 MD5sum: b7c82b74436c4f6f8d48a1c5e1ba4296
@@ -195,6 +203,7 @@ Conflicts: com.zqbb.hello.keyboard.ai
 Architecture: iphoneos-arm64e
 Version: 6.6.6-3
 Installed-Size: 11100
+Priority: optional
 Filename: debs/cn.zqbb.hello.keyboard.ai_6.6.6-3_iphoneos-arm64e.deb
 Size: 2812288
 MD5sum: ca14c1e720358597e634ef3507b327de
@@ -213,6 +222,7 @@ SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.memorystatus
 Architecture: iphoneos-arm64e
 Version: 3.9.0-6
 Installed-Size: 11476
+Priority: optional
 Filename: debs/cn.zqbb.hello.memorystatus_3.9.0-6_iphoneos-arm64e.deb
 Size: 3067422
 MD5sum: 2e7492c9d464414ae9b606a96ac53321
@@ -231,6 +241,7 @@ SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.qactions
 Architecture: iphoneos-arm64e
 Version: 1.3.0-1
 Installed-Size: 2480
+Priority: optional
 Filename: debs/cn.zqbb.hello.qactions_1.3.0-1_iphoneos-arm64e.deb
 Size: 667232
 MD5sum: 1dc668bac51f743707763182fecd44ee
@@ -249,6 +260,7 @@ SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
 Architecture: iphoneos-arm64e
 Version: 1.0.0-5
 Installed-Size: 5488
+Priority: optional
 Filename: debs/cn.zqbb.hello.quick.panel_1.0.0-5_iphoneos-arm64e.deb
 Size: 1498688
 MD5sum: 677002f21733799860208de00798c6dd
@@ -267,6 +279,7 @@ Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64e
 Version: 0.0.1-14
 Installed-Size: 532
+Priority: optional
 Filename: debs/com.sini921.quickappskill_0.0.1-14_iphoneos-arm64e.deb
 Size: 61176
 MD5sum: fd012d5c72f82cab74e239db8cee7534
@@ -284,6 +297,7 @@ Architecture: iphoneos-arm64e
 Version: 1.1
 Installed-Size: 168
 icon: https://huayuarc.github.io/icon/cellbell.jpg
+Priority: optional
 Filename: debs/com.yaowell.cellbell_1.1_iphoneos-arm64e.deb
 Size: 7844
 MD5sum: 900e8e63f62d656aff9d0d4af6bc19e5
@@ -300,6 +314,7 @@ Depends: mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 1.0
 Installed-Size: 168
+Priority: optional
 Filename: debs/com.yourname.replace5gplus_1.0_iphoneos-arm64.deb
 Size: 3300
 MD5sum: 1a236092f521d823e4cefc28130bf44d
@@ -317,6 +332,7 @@ Architecture: iphoneos-arm64e
 Version: 1.0
 Installed-Size: 168
 Pre-Depends: rootless-compat(>= 0.9)
+Priority: optional
 Filename: debs/com.yourname.replace5gplus_1.0_iphoneos-arm64e-1.deb
 Size: 4562
 MD5sum: 0458a4dafbbbb9ee391459021f6eee2e
@@ -333,6 +349,7 @@ Depends: firmware (>= 15.0), firmware (<< 19.0), mobilesubstrate, preferenceload
 Architecture: iphoneos-arm64
 Version: 2.0
 Installed-Size: 3360
+Priority: optional
 Filename: debs/iOS27动画Animation_2.0_clean_arm64.deb
 Size: 730226
 MD5sum: d4870b3b1865e4b4d4055982f9f26424
@@ -349,6 +366,7 @@ Depends: firmware (>= 15.0), firmware (<< 19.0), mobilesubstrate, preferenceload
 Architecture: iphoneos-arm64e
 Version: 2.0
 Installed-Size: 3360
+Priority: optional
 Filename: debs/iOS27动画Animation_2.0_clean_arm64e.deb
 Size: 730228
 MD5sum: e601a0e04c62382330468e79c8818424
@@ -365,6 +383,7 @@ Icon: file:///usr/share/doleo/icon.png
 Architecture: iphoneos-arm64e
 Version: 1.0.4
 Installed-Size: 1008
+Priority: optional
 Filename: debs/im.mjh.doleo.roothide_1.0.4_iphoneos-arm64e.deb
 Size: 241568
 MD5sum: 89bef34efce027a460b3fa00b04fcb3a
@@ -387,6 +406,7 @@ Sponsor: 搬运工
 Icon: https://chinesebuilding.club/pic/cydia.png
 Description: Safari Essential Features感谢搬运工源群友萝卜购买并分享此插件，非常感谢好萝卜！此插件为iPhone自带浏览器增强插件，功能非常的多，使用，强烈建议用safri的用户下载！已添加进刀刀源汉化文件，感谢妖刀，本插件非常的好用！推荐！ 本包已内置原「safarix依赖」（SafariXHook），单包安装即可，无需再单独安装 byg.iosios.net.safarixhook，不会再因缺依赖闪退。
 Pre-Depends: rootless-compat(>= 0.9)
+Priority: optional
 Filename: debs/safarix_1.9.9-1__iphoneos-arm64e.deb
 Size: 381448
 MD5sum: 6bb3862c0ac228eba8a36f6817606740
@@ -406,6 +426,7 @@ Installed-Size: 4148
 Icon: https://axs66.github.io/pro/icon/snapper.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper/js.json
 Pre-Depends: rootless-compat(>= 0.9)
+Priority: optional
 Filename: debs/snapper3破解版_1.2.1.deb
 Size: 2669224
 MD5sum: a5cd6630afce98aac2673ebac63b9d3f
@@ -429,6 +450,7 @@ SileoDepiction: https://axs66.github.io/pro/sileodepiction/ios16dao/js.json
 Architecture: iphoneos-arm64e
 Version: 5.2.0-244
 Installed-Size: 704
+Priority: optional
 Filename: debs/动态岛dynamicisland_arm64e.deb
 Size: 122156
 MD5sum: 0040d6aef017308e36922aab1f335f50
@@ -444,6 +466,7 @@ Section: Tweaks
 Architecture: iphoneos-arm64e
 Version: 1.0.1
 Installed-Size: 72
+Priority: optional
 Filename: debs/去除微信键盘背景.deb
 Size: 3336
 MD5sum: 66ed68a6f921ac702389eaa41706f682
@@ -460,6 +483,7 @@ Description: The password box can be used with third-party input methods密码�
 Name: 强制第三方输入法-roothide
 Author: 来了老弟
 Sponsor: 来了老弟
+Priority: optional
 Filename: debs/强制第三方输入法-roothide_1.0_iphoneos-arm64e.deb
 Size: 4652
 MD5sum: 2808a408e5dd882c2a8a5be6ee318141
@@ -486,6 +510,7 @@ Description: 适配 iOS 17.0 的拍照快门静音（arm64e / roothide 原生）
  双层兜底。只屏蔽系统音 ID 1108（photoShutter.caf），不影响其它提示音。
  不修改系统文件、不联网、卸载即恢复。
 Pre-Depends: rootless-compat(>= 0.9)
+Priority: optional
 Filename: debs/拍照静音.deb
 Size: 5340
 MD5sum: 26143a610cb364f0744cd9498acb5431
@@ -509,7 +534,7 @@ Sponsor: thebigboss.org <http://thebigboss.org>
 dev: tinyapps
 Tag: purpose::extension, role::enduser
 Icon: file:///var/jb/Applications/AntiTracker.app/AppIcon29x29@2x.png
-
+Priority: optional
 Filename: debs/查岗报警器.deb
 Size: 1044840
 MD5sum: c954751af2b3f095f2f3251da342b4b8
@@ -527,6 +552,7 @@ Architecture: iphoneos-arm64e
 Version: 2.9.2+unlocked
 Installed-Size: 5632
 Pre-Depends: rootless-compat(>= 0.9)
+Priority: optional
 Filename: debs/破解版apptools15-2.9.2.deb
 Size: 6040546
 MD5sum: 537118c0e7317ca95d5af2787ea45694
@@ -554,6 +580,7 @@ Name: 禁止显示维修记录
 Author: xybp888
 SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/NoAppleMobileRepair/js.json
 Icon: https://TrollStoreX.Github.io/sileodepiction/NoAppleMobileRepair/icon.png
+Priority: optional
 Filename: debs/禁止显示维修记录_0.0.1-88_iphoneos-arm64e.deb
 Size: 12240
 MD5sum: ecbab6fe2bf7d3436331b0c044dce365
@@ -573,6 +600,7 @@ Name: 禁用底部切换APP手势
 Author: xybp888
 Depiction: https://apt.htv123.com/view/62
 SileoDepiction: https://apt.htv123.com/sileo/62
+Priority: optional
 Filename: debs/禁用底部切换APP手势_0.0.1-75_iphoneos-arm64e.deb
 Size: 5148
 MD5sum: 6c1b8bdc07e01bd7b2b925ba7a175fd0
@@ -592,6 +620,7 @@ Version: 0.6.10
 Installed-Size: 404
 Pre-Depends: rootless-compat(>= 0.9)
 icon: https://huayuarc.github.io/icon/qqantirecall.jpg
+Priority: optional
 Filename: debs/芭比QQ_0.6.10_iphoneos-arm64e.deb
 Size: 65088
 MD5sum: c74941332654aebba40b87b2a0f68745
@@ -611,6 +640,7 @@ Section: Tweaks
 Depends: firmware (>= 4.0), findutils, apt | apt7
 icon: https://sini921.github.io/repo/sileodepiction/icon/icleanerpro.png
 Pre-Depends: rootless-compat(>= 0.9)
+Priority: optional
 Filename: debs/适配ios17 icleanerpro_7.10.0-1.deb
 Size: 1089500
 MD5sum: d9d3b43e870be30af1f628a186d4d331
@@ -626,9 +656,10 @@ Author: MacXK
 Architecture: iphoneos-arm64e
 Version: 0.1-1
 Installed-Size: 168
+Maintainer: unknown <unknown@localhost>
+Priority: optional
 Filename: debs/酷我.deb
 Size: 3580
 MD5sum: a1d7623852f529adb90602860e21b045
 SHA1: 6a9556aeb6a1ec4f86c392fc1f99c7e86ec20426
 SHA256: 77390c6b869597e7c6650a3e5cb0089d784c757ec9677ded10252106398fe5b9
-
