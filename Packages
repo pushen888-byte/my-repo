@@ -289,33 +289,6 @@ MD5sum: fd012d5c72f82cab74e239db8cee7534
 SHA1: bb75ff0f34e265dab79c354977140bcb5cfc776a
 SHA256: ffd377dd8d9687f9bce2076e99226377a06374453f6a64b7b022f838f7f7b9ff
 
-Package: com.xybp888.noapplemobilerepairs
-Version: 0.0.1-88
-Section: Tweaks
-Maintainer: xybp888
-Description: No Apple MobileRepair
- * 禁止在设置页面显示维修记录，例如更换电池的提醒、屏幕等
- * 更换第三方电池后，开启显示正常电池健康值。
- * 屏蔽关于本机显示未知部件记录。
- * 屏蔽设置显示“红1”以及电池更新提醒信息。
- * 屏蔽设置系统 OTA 升级显示“红1”提醒信息
- * 本插件免费使用，安装即可生效，无设置
- * 本插件在 16.5 多巴胺越狱环境下测试通过，其他系统自行测试
-Depends: mobilesubstrate (>= 0.9.5000)
-Architecture: iphoneos-arm64e
-Installed-Size: 152
-Name: 禁止显示维修记录
-Author: xybp888
-SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/NoAppleMobileRepair/js.json
-Icon: https://TrollStoreX.Github.io/sileodepiction/NoAppleMobileRepair/icon.png
-Conflicts: com.xybp888.noapplemobilerepair
-Pre-Depends: rootless-compat(>= 0.9)
-Filename: debs/com.xybp888.noapplemobilerepairs_0.0.1-88_iphoneos-arm64e.deb
-Size: 15218
-MD5sum: c5e50771de8be8181783426efcb600ed
-SHA1: ce453b5046bc0958b9497cfeb67e716ec03f0d44
-SHA256: b2e5ddcd99425e0ea075dafefdbe0df571708ff3d80304fd980f3145c24c6a6d
-
 Package: com.yaowell.cellbell
 Name: CellBell
 Depends: mobilesubstrate
