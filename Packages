@@ -84,7 +84,7 @@ Section: Tweaks
 Installed-Size: 648
 Maintainer: kanuo
 Architecture: iphoneos-arm64e
-Version: 3.8.11
+Version: 3.8.12-1
 Depends: firmware (>= 15.0), mobilesubstrate, apt, dpkg, coreutils, sed
 Description: 越狱插件与配置备份恢复工具（rootless + RootHide 隐根适配）
  轻量、现代 UI 的越狱备份工具，专为解决重装、重越狱、迁移插件与配置的痛点而设计。
@@ -123,11 +123,11 @@ dev: kanuo
 Icon: https://jimkanuo.github.io/apt-repo/depictions/icon/snapbackup.png
 SileoDepiction: https://jimkanuo.github.io/apt-repo/depictions/com.snapbackup.json
 Priority: optional
-Filename: debs/SnapBackup 备份恢复_3.8.11_iphoneos-arm64e.deb
-Size: 1253580
-MD5sum: b946c0fc2d0cbe6bc1aad1a2fc472df1
-SHA1: 30acec0f8002b900a942b1fef402ff3ed7639978
-SHA256: 9b18982012571fbff79da2ac42b8a60e486d85a0b2e5bc27570a7eb2bc377648
+Filename: debs/SnapBackup_3.8.12-1_iphoneos-arm64e.deb
+Size: 1253854
+MD5sum: 3edbd89eb2b993d6bb01bbcaf081cfa7
+SHA1: 3b681f6e2d27b984164f70b15347806522b90f83
+SHA256: 428973b08a323a036db09db273aadd90e58eac809dabbc023211cc641bedcf8a
 
 Package: byg.iosios.net.panoramicview
 Version: 1.0.16
