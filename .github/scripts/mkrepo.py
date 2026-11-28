@@ -26,16 +26,21 @@ def read_control(deb):
         print(f"WARN: 跳过无法读取的包 {deb}", file=sys.stderr)
         return None
     txt = out.stdout.decode("utf-8", "replace").replace("\r\n", "\n")
-    res, in_desc = [], False
+    res, in_desc, pending_blank = [], False, False
     for line in txt.split("\n"):
         if not line.strip():
             if in_desc:
-                if res and res[-1] != " .":
-                    res.append(" .")
+                pending_blank = True
             continue
         if line[0] in " \t":
+            if pending_blank:
+                # 列表项前的空行不补 " ."，避免出现 "- ." 这种脏行
+                if not line.lstrip().startswith(("-", "*")):
+                    res.append(" .")
+                pending_blank = False
             res.append(line)
             continue
+        pending_blank = False
         in_desc = line.startswith("Description:")
         res.append(line)
     while res and not res[-1].strip():
