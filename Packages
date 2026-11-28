@@ -339,6 +339,45 @@ MD5sum: 0458a4dafbbbb9ee391459021f6eee2e
 SHA1: 62e0f04200eaa784f6a1999d9405132e4be6f8c4
 SHA256: 86481439a81650bae46b3f68fb7ffbee0019e72ea8eacb2c3661395371f69b76
 
+Package: com.zege.liquidglaze
+Name: 液态琉璃 Liquid Glaze
+Version: 2.0.0-321
+Architecture: iphoneos-arm64e
+Description: 液态琉璃 · 让整个 iOS 界面变成液态玻璃（自编版）。
+ 【本版更新 · 2.0.0-321】
+ • 修复下拉通知中心时 SpringBoard 爆栈（玻璃安装路径加重入保护）
+ 【功能】
+ • 液态玻璃渲染引擎（对标 iOS 26 Liquid Glass 系统）
+ • 锁屏大时钟 / 日期 / 通知 / 横幅 / 灵动岛 / 上下文菜单 / 警报渐变引擎，参数可调
+ • 小组件去背景及相应设置项
+ • 全界面导航栏液态玻璃
+ • 底部弹窗 / App 弹窗液态玻璃
+ • 灵动岛液态玻璃（上岛全元素液态）
+ • 「灵动岛」独立设置页面
+ • 锁屏日期 / 农历行液态玻璃（跟随时钟效果）
+ • 锁屏「通知清除按钮」透明化、「通知中心」文字直接隐藏
+ • 音量 HUD 液态玻璃
+ • 锁屏时钟随通知 / 滚动 / 编辑拖拽连续变化大小
+ 【兼容性】
+ 已验证：iOS 17.0（roothide / Relaxin 越狱）
+ 支持系统：iOS 16.0–17.3.1
+ 本插件包名 com.zege.liquidglaze 与历史包为两个独立插件：装了旧包不会自动收到本线更新，需重新安装本包（安装时会提示替换旧包）。
+Maintainer: 泽哥有道理
+Author: 泽哥有道理
+Section: Tweaks
+Depends: ellekit, com.opa334.libsandy (>= 1.1.6), firmware (>= 14.0), firmware (<< 26.0), preferenceloader, com.opa334.altlist
+Icon: https://repo.zege.top/depictions/icon-liquidglaze.png
+Replaces: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Conflicts: dylv.liquidass, dylv.zege.liquidass, dylv.blurless, com.zegeyoudaoli.liquidass27
+Depiction: https://repo.zege.top/depictions/liquidglaze
+Sileodepiction: https://repo.zege.top/depictions/liquidglaze.json
+Priority: optional
+Filename: debs/com.zege.liquidglaze_2.0.0-321_iphoneos-arm64e.deb
+Size: 5449074
+MD5sum: 3a21d70778d76adae6cfa83422a9a6e7
+SHA1: a6c768ffd6d7704de75092fed48c68fa152cba51
+SHA256: 83f25c0e2653a332f9a7b7cc432c4af430e079a362a8762a2b9f46147f8f17e4
+
 Package: iya.banana.ios27animation
 Name: iOS27 Animation
 Description: iOS27-inspired system animations for iOS15-18.
