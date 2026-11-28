@@ -57,22 +57,6 @@ MD5sum: 71345c53011a52c52acfcbfeede6a9df
 SHA1: c6bc1d74509aeeb41564208cad75c7414edadb1e
 SHA256: 0fb61029c2d03d4c66066415f34fdeda23f1a40823753e9366cf8d55f3013020
 
-Package: com.82flex.panoramicview
-Name: PanoramicView
-Description: Two apps, full size, one swipe apart.
-Maintainer: 82Flex
-Author: 82Flex
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Architecture: iphoneos-arm64e
-Version: 1.0.16
-Installed-Size: 3716
-Filename: debs/PanoramicView_1.0.16.deb
-Size: 722004
-MD5sum: 6d676f439569eec87b61684ffee2fe38
-SHA1: 7e370385efdc763f964146d766dc330dc94dc6dc
-SHA256: 9a8e8806e34b8ea61600ae27604ab380ebcc56ec80af2f744027194fb52e913d
-
 Package: com.dao.noline
 Section: 嗨-系统
 Installed-Size: 168
