@@ -1,6 +1,5 @@
 name: Publish Repo
 
-# 索引生成改为 dpkg-deb -f 直读 + iconv 清洗，杜绝非 UTF-8 截断字节
 on:
   push:
     branches: [main]
@@ -35,23 +34,21 @@ jobs:
           [ -f CydiaIcon.png ] && cp -f CydiaIcon.png public/ || true
 
           cd public
-          : > Packages
-          for f in debs/*.deb; do
-            [ -f "$f" ] || continue
-            dpkg-deb -f "$f" >> Packages
-            {
-              echo "Filename: $f"
-              echo "Size: $(stat -c%s "$f")"
-              echo "MD5sum: $(md5sum "$f" | cut -d' ' -f1)"
-              echo "SHA1: $(sha1sum "$f" | cut -d' ' -f1)"
-              echo "SHA256: $(sha256sum "$f" | cut -d' ' -f1)"
-              echo
-            } >> Packages
-          done
-
-          # 兜底：任何 control 自带的非法字节一律剔除，保证严格 UTF-8
+          python3 ../.github/scripts/mkrepo.py > Packages
           iconv -f UTF-8 -t UTF-8 -c Packages > Packages.clean
           mv -f Packages.clean Packages
+
+          # 硬校验：严格 UTF-8 + 每个段必须含 Filename
+          python3 - <<'PY'
+          import sys
+          raw = open('Packages','rb').read()
+          raw.decode('utf-8')
+          blocks = [b for b in raw.decode().split('\n\n') if 'Package: ' in b]
+          bad = [b.split('\n')[0] for b in blocks if '\nFilename: ' not in b and not b.startswith('Filename: ')]
+          print(f"段数={len(blocks)} 缺失 Filename={bad}")
+          if bad:
+              sys.exit("索引存在残缺段，构建中止")
+          PY
 
           gzip -nfk Packages
           bzip2 -fk Packages
@@ -66,7 +63,6 @@ jobs:
       - uses: actions/deploy-pages@v4
         id: deployment
 
-      # 把索引写回仓库，供第三方 App 通过 raw/API 读取
       - name: Commit index to main
         if: success()
         run: |
