@@ -533,6 +533,33 @@ MD5sum: 537118c0e7317ca95d5af2787ea45694
 SHA1: 268a9298be0d02eae935d4d4932bdafcb1ed558d
 SHA256: 5bc0d5241abec4fe81624bcba8c407f2c43eb366982fefa9f84b26764a4dd31f
 
+Package: com.xybp888.noapplemobilerepairs
+Section: Tweaks
+Installed-Size: 152
+Maintainer: xybp888
+Architecture: iphoneos-arm64e
+Version: 0.0.1-88
+Depends: mobilesubstrate (>= 0.9.5000)
+Pre-Depends: rootless-compat (>= 0.9)
+Conflicts: com.xybp888.noapplemobilerepair
+Description: No Apple MobileRepair
+ * 禁止在设置页面显示维修记录，例如更换电池的提醒、屏幕等
+ * 更换第三方电池后，开启显示正常电池健康值。
+ * 屏蔽关于本机显示未知部件记录。
+ * 屏蔽设置显示“红1”以及电池更新提醒信息。
+ * 屏蔽设置系统 OTA 升级显示“红1”提醒信息
+ * 本插件免费使用，安装即可生效，无设置
+ * 本插件在 16.5 多巴胺越狱环境下测试通过，其他系统自行测试
+Name: 禁止显示维修记录
+Author: xybp888
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/NoAppleMobileRepair/js.json
+Icon: https://TrollStoreX.Github.io/sileodepiction/NoAppleMobileRepair/icon.png
+Filename: debs/禁止显示维修记录_0.0.1-88_iphoneos-arm64e.deb
+Size: 12240
+MD5sum: ecbab6fe2bf7d3436331b0c044dce365
+SHA1: f74c3c6e4a2a01342c9b417a1f99110e38f30f31
+SHA256: a00d19a0eb9a5cf4f258a52185e2258932acc353f2818007f16b1cacb64553ef
+
 Package: com.xybp888.disabledgesture
 Section: Tweaks
 Installed-Size: 152
