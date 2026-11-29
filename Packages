@@ -12,14 +12,13 @@ Description: cc26
 Repo: https://repo.ya-ebal.mom
 Name: cc26
 Author: evgeniy558
-Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
-SileoDepiction: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/Depiction/depiction.json
+Icon: https://pushen888-byte.github.io/icons/cc26.png
 Priority: optional
 Filename: debs/CC26_3.2.3_iphoneos-arm64e.deb
-Size: 2519916
-MD5sum: 90a5c78b3c9ab5806f08ee4c07a7547f
-SHA1: 845e8116bfc9f8dd38d878f29ebd05981b881262
-SHA256: af56689e05755b109dbf6fd0915598380e18951f45f80a3124634b7c6585044a
+Size: 2519870
+MD5sum: 827dcb75b7206c515b90487e2995df9c
+SHA1: 18937ae5135b593354a6fa87347b689bcaec00a5
+SHA256: 6022efc9a8b3a4b5bb1eb280e022fc072c44dccad5649a2d513bc1cb3105b9b9
 
 Package: com.dao.ccless
 Section: 嗨-工具
