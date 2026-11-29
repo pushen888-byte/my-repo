@@ -52,6 +52,12 @@ jobs:
           gzip -nfk Packages
           bzip2 -fk Packages
 
+          # 兼容 Repo Manager App 的地址拼接（固定为 /<user>.github.io/<repo>/）
+          COMPAT="${GITHUB_REPOSITORY##*/}"
+          COMPAT=$(echo "$COMPAT" | tr "A-Z" "a-z")
+          mkdir -p "public/$COMPAT"
+          cp -f Packages Packages.gz Packages.bz2 Release "public/$COMPAT/" 2>/dev/null || true
+
           printf 'Origin: 时间源\nLabel: 时间源\nSuite: stable\nCodename: sileo\nArchitectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e\nComponents: main\nDescription: 时间源\n' > Release
           printf '<!doctype html><meta charset=utf-8><meta name=viewport content=width=device-width><title>时间源</title><h1>时间源</h1><p>添加此地址到 Sileo。</p>' > index.html
 
