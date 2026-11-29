@@ -31,6 +31,7 @@ jobs:
           find debs -maxdepth 1 -name '*.deb' -exec cp -f {} public/debs/ \;
           [ -f icon.png ] && cp -f icon.png public/ || true
           [ -f CydiaIcon.png ] && cp -f CydiaIcon.png public/ || true
+          [ -d icons ] && mkdir -p public/icons && cp -f icons/*.png public/icons/ 2>/dev/null || true
 
           cd public
           python3 ../.github/scripts/mkrepo.py > Packages
