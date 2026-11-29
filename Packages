@@ -1,3 +1,26 @@
+Package: com.evgeniy558.controlcenter18
+Section: Tweaks
+Installed-Size: 17045
+Maintainer: evgeniy558 (Original); Simplified Chinese resource merge
+Architecture: iphoneos-arm64e
+Version: 3.2.3
+Provides: com.dao.cchide, com.sini.locationservicecc, com.brend0n.nopassafterrespringsafe
+Replaces: com.dao.cchide, com.local.controlcenter18.fullchinese, com.sini.locationservicecc, com.brend0n.nopassafterrespringsafe
+Conflicts: com.dao.cchide, com.local.controlcenter18.fullchinese, com.sini.locationservicecc, com.brend0n.nopassafterrespringsafe, com.skypain.cclocation, com.skypain.ccsettrings, com.skypain.ccrespring, com.sop.cpumagicrootless, netskao.ccbadgeclear-rootless, com.mtac.uptime, netskao.alipayscan-rootless, netskao.wechatscan-rootless, com.skypain.ccvpn, netskao.ccswitchdata-rootless, netskao.ccsim-rootless, netskao.tinyccmodules-rootless, netskao.cccellularrate-rootless, netskao.quantumultxlauncher-rootless, com.p2kdev.snapper2cc, com.skypain.ccautobrightness, com.skypain.ccscreenshot, com.skypain.cclockscreen, xyz.cypwn.safeccmodules, com.zqbb.ccpay, com.zqbb.qszqb, com.netskao.ccbadgeclear, com.kingpuffdaddi.control-center.ccvpn, com.netskao.cclifttowake, com.kdt.caperfhudmodule, com.kingpuffdaddi.control-center.ccvibration, com.hk.roothide.cc, com.hk.rootless.cc
+Depends: mobilesubstrate, firmware (>= 17.0), firmware (<< 18.0), preferenceloader, com.opa334.ccsupport (>= 1.2), rootless-compat (>= 0.9)
+Description: cc26
+Repo: https://repo.ya-ebal.mom
+Name: cc26
+Author: evgeniy558
+Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
+SileoDepiction: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/Depiction/depiction.json
+Priority: optional
+Filename: debs/CC26_3.2.3_iphoneos-arm64e.deb
+Size: 2519916
+MD5sum: 90a5c78b3c9ab5806f08ee4c07a7547f
+SHA1: 845e8116bfc9f8dd38d878f29ebd05981b881262
+SHA256: af56689e05755b109dbf6fd0915598380e18951f45f80a3124634b7c6585044a
+
 Package: com.dao.ccless
 Section: 嗨-工具
 Maintainer: 妖刀
