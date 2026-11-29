@@ -267,6 +267,26 @@ MD5sum: 677002f21733799860208de00798c6dd
 SHA1: fd03c8aa72c5d0a16a0ad695ce19ebea366486c5
 SHA256: b1f984eb377d2eb244ca4cdcf735ab97f8f811050e2ef2d9664f8715fa1ad30e
 
+Package: cn.zqbb.holdcpu
+Name: Hello CPU（免授权）
+Description:(解除温控) (锁定低电量CPU频率)
+Maintainer: zqbb
+Author: zqbb
+Section: zqbb Tweaks
+Conflicts: com.yourepo.0xash.powercuff, byg.iosios.net.powercuff, com.dao.powercuff, com.rpetrich.powercuff, com.yourepo.0xash.devicemonitor, com.yourepo.0xash.fuckthermal, com.shadow.fuckthermal, com.dao.fuckthermal, byg.iosios.net.monitor, byg.iosios.net.disablethermalmonitord, com.nan.disablethermalmonitord
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.ccsupport
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.holdcpu
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.holdcpu
+Architecture: iphoneos-arm64e
+Version: 2.3.5-5.mg1
+Installed-Size: 3672
+Priority: optional
+Filename: debs/cn.zqbb.holdcpu_2.3.5-5.mg1_iphoneos-arm64e.deb
+Size: 1304438
+MD5sum: a46a3eeb1cd5ceb851525e740fddf1bf
+SHA1: ec63c40312f2dcac43a6b3461c0ff868bbcb1a73
+SHA256: 668cdd1e686feed82c9e871fb72c4431bc0ca502a07f7e0d1f7743acb00f654f
+
 Package: com.huayuarc.cputhermal
 Name: CPU 解除温控
 Author: Huayuarc
@@ -286,6 +306,26 @@ MD5sum: 5c5eb26572adb712c4ab12895d72c0e2
 SHA1: 5ce8aad27d1ee076ede8e4ec5a701576cb3988f9
 SHA256: 6b078b43c04a3a0d67791ab90065f9fa2d1722732b83e101b2a9cade29709a70
 
+Package: com.muzi.mutool
+Name: MUtool（免授权）
+Description: MUtool 多功能工具集：灵动岛电池胶囊与电源菜单、桌面悬浮信息药丸（网速 / CPU / 内存 / 电池 / 天气 / 时间）、三合一状态栏、文件夹主题与大文件夹、通话自动录音与录屏增强、自动禁用 SIM 与卡槽管理、IPCC 运营商配置、WiFi 永连、充电提示音与 MagSafe 动画、温控调优、锁屏与主屏幕增强、定时任务、电池健康与深度信息。支持 rootless / roothide，iOS 15-17。
+Maintainer: Muzi
+Author: Muzi
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.muzi.mutoollite
+Icon: https://muzikeji.github.io/sileo/icons/mutool.png
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mutool.json
+Architecture: iphoneos-arm64
+Version: 2.2.83-1
+Installed-Size: 5884
+Priority: optional
+Filename: debs/com.muzi.mutool_2.2.83-1_iphoneos-arm64.deb
+Size: 926260
+MD5sum: d2f5a8834f1b8565bdeebfbe30b7c421
+SHA1: 3203df36bed5fef1c305ac5f09e5067091539992
+SHA256: 8e1e68773306628bb736ba479d1eacdfa92378103561f5b2ff619e930d879058
+
 Package: com.sini921.quickappskill
 Name: QuickAppsKill(roothide)
 Icon: https://sini921.github.io/repo/sileodepiction/icon/quickappskill.png
@@ -304,6 +344,23 @@ Size: 61176
 MD5sum: fd012d5c72f82cab74e239db8cee7534
 SHA1: bb75ff0f34e265dab79c354977140bcb5cfc776a
 SHA256: ffd377dd8d9687f9bce2076e99226377a06374453f6a64b7b022f838f7f7b9ff
+
+Package: com.siwenjiajia.tweak
+Name: 抖音优化（免授权）
+Version: 28.54
+Architecture: iphoneos-arm64
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Conflicts: com.siwenjiajia.tweak.comm, com.siwenjiajia.tweak.free
+Description: 抖音优化 交流版 28.54（免授权·完整版）。玻璃拟态、语音朗读、视频统计等，联网功能较多，仅自用。
+Author: siwenjiajia
+Maintainer: personal
+Section: 抖音插件
+Priority: optional
+Filename: debs/com.siwenjiajia.tweak_28.54_iphoneos-arm64.deb
+Size: 3689024
+MD5sum: 8d7d13e9f0e88dec56c4afb67b09084e
+SHA1: f718e599d89977e937392a4285d3ccb895d44241
+SHA256: f07b073f8ad9b3418783a0143d5803803ac1dca01bf657cbf06ba1466483aaa5
 
 Package: com.yaowell.cellbell
 Name: CellBell
