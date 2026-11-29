@@ -267,6 +267,25 @@ MD5sum: 677002f21733799860208de00798c6dd
 SHA1: fd03c8aa72c5d0a16a0ad695ce19ebea366486c5
 SHA256: b1f984eb377d2eb244ca4cdcf735ab97f8f811050e2ef2d9664f8715fa1ad30e
 
+Package: com.huayuarc.cputhermal
+Name: CPU 解除温控
+Author: Huayuarc
+Description: 适配 iOS 15-17 与不同 iPhone/iPad 机型的温控管理插件。注入 thermalmonitord，支持解除温控、低功耗、CPU/GPU/Package 功率策略及 /System/Library/ThermalMonitor 运行时配置补丁。解除温控默认保持高性能（不降频、不掉帧、不暗屏），空闲时由原生 DVFS 自动降频以减少发热。
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Maintainer: Huayuarc
+Section: Tweaks
+Icon: https://huayuarc.github.io/icon/cputhermal.png
+Sileodepiction: https://huayuarc.github.io/sileodepiction/CPUthermal/js.json
+Architecture: iphoneos-arm64e
+Version: 9.9.9
+Installed-Size: 1644
+Priority: optional
+Filename: debs/com.huayuarc.cputhermal_9.9.9_iphoneos-arm64e.deb
+Size: 117632
+MD5sum: 5c5eb26572adb712c4ab12895d72c0e2
+SHA1: 5ce8aad27d1ee076ede8e4ec5a701576cb3988f9
+SHA256: 6b078b43c04a3a0d67791ab90065f9fa2d1722732b83e101b2a9cade29709a70
+
 Package: com.sini921.quickappskill
 Name: QuickAppsKill(roothide)
 Icon: https://sini921.github.io/repo/sileodepiction/icon/quickappskill.png
