@@ -82,6 +82,23 @@ MD5sum: 71345c53011a52c52acfcbfeede6a9df
 SHA1: c6bc1d74509aeeb41564208cad75c7414edadb1e
 SHA256: 0fb61029c2d03d4c66066415f34fdeda23f1a40823753e9366cf8d55f3013020
 
+Package: im.mjh.fakeperm.roothide
+Name: 虚拟权限 · Fake Permission (Roothide)
+Description: 针对任意 App 单独配置虚拟权限，防止隐私被过度索要。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>=15.0), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 8.9.3
+Installed-Size: 1588
+Priority: optional
+Filename: debs/FakePermission_8.9.3_arm64e.deb
+Size: 282146
+MD5sum: df05845d523fce7e81aedf248d7dfe28
+SHA1: dc29bd1beeed78196d41565724fa7b6e012bec9e
+SHA256: 339e00dc705e98bc74ba0bab16540ee77a097dcd613df27751513abe937ffd2f
+
 Package: com.dao.noline
 Section: 嗨-系统
 Installed-Size: 168
@@ -819,6 +836,25 @@ Size: 65088
 MD5sum: c74941332654aebba40b87b2a0f68745
 SHA1: 0318e30db39cf736c7639f6909312efb0a2c0c92
 SHA256: 71bb8ebc810cb28de67c4207cfb31c44abe9545b98da453e921a6e03de23851f
+
+Package: im.mjh.fakeperm.roothide
+Name: 虚拟权限 · Fake Permission (Roothide)
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 9.0.2
+Installed-Size: 7564
+Priority: optional
+Filename: debs/虚拟权限_9.0.2_roothide.deb
+Size: 3406748
+MD5sum: 2e2b290612a8263ea8813c16b3511e84
+SHA1: ef5fb9a61318aca7b37d4ccb67008ee4f26b7f5d
+SHA256: ef855d04c4228047bb48f848e09b2167f4e0d09fdf0433d971f74da2daba24c0
 
 Package: com.sini.icleanerpro
 Name: iCleaner Pro
