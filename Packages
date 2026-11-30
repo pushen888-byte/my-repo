@@ -818,3 +818,23 @@ Size: 3580
 MD5sum: a1d7623852f529adb90602860e21b045
 SHA1: 6a9556aeb6a1ec4f86c392fc1f99c7e86ec20426
 SHA256: 77390c6b869597e7c6650a3e5cb0089d784c757ec9677ded10252106398fe5b9
+
+Package: com.muzi.mutool
+Name: MUtool（免授权·roothide）
+Description: MUtool 多功能工具集：灵动岛电池胶囊与电源菜单、桌面悬浮信息药丸（网速 / CPU / 内存 / 电池 / 天气 / 时间）、三合一状态栏、文件夹主题与大文件夹、通话自动录音与录屏增强、自动禁用 SIM 与卡槽管理、IPCC 运营商配置、WiFi 永连、充电提示音与 MagSafe 动画、温控调优、锁屏与主屏幕增强、定时任务、电池健康与深度信息。支持 rootless / roothide，iOS 15-17。
+Maintainer: Muzi
+Author: Muzi
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.muzi.mutoollite
+Icon: https://muzikeji.github.io/sileo/icons/mutool.png
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mutool.json
+Architecture: iphoneos-arm64e
+Version: 9.9.9
+Installed-Size: 5884
+Priority: optional
+Filename: debs/com.muzi.mutool_9.9.9_iphoneos-arm64e.deb
+Size: 3088538
+MD5sum: b4113db2033c2cf030f5ad0f445396b7
+SHA1: 193c673eda071016fbe44c020690b79c27228a7a
+SHA256: 2d97773cdeced158c3dbc4421825f54e3faa205f58022a5a693a913dc972efa6
