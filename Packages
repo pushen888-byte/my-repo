@@ -327,6 +327,24 @@ MD5sum: 8f236c8ee64cc3820c27c83fa15995bf
 SHA1: 3a618dd0caf65a2a4fe5f5811033bf53f843ea2c
 SHA256: 6fb1fb653ba4e96d02f6457c8a00536570776bc13ed9341751777d22b36a6646
 
+Package: com.crctdd.ios27animation
+Name: iOS27 Animation
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Architecture: iphoneos-arm64e
+Version: 9.9.9
+Installed-Size: 272
+Priority: optional
+Filename: debs/com.crctdd.ios27animation_9.9.9_iphoneos-arm64e.deb
+Size: 67856
+MD5sum: ee26033d76213365e7f14c1b3399763c
+SHA1: af47c6bb7ed839248c4092aeb80ea2ebb112c6e9
+SHA256: d206d519dacdfa1be03de82ad7a76d2ee05a3b09437132baaa552cda6f57e7c8
+
 Package: com.huayuarc.cputhermal
 Name: CPU 解除温控
 Author: Huayuarc
@@ -838,21 +856,3 @@ Size: 3580
 MD5sum: a1d7623852f529adb90602860e21b045
 SHA1: 6a9556aeb6a1ec4f86c392fc1f99c7e86ec20426
 SHA256: 77390c6b869597e7c6650a3e5cb0089d784c757ec9677ded10252106398fe5b9
-
-Package: com.crctdd.ios27animation
-Name: iOS27 Animation
-Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
-Maintainer: crctdd
-Author: crctdd
-Section: Tweaks
-Depends: mobilesubstrate, firmware (>= 15.0)
-Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
-Architecture: iphoneos-arm64e
-Version: 9.9.9
-Installed-Size: 272
-Priority: optional
-Filename: debs/com.crctdd.ios27animation_9.9.9_iphoneos-arm64e.deb
-Size: 67856
-MD5sum: ee26033d76213365e7f14c1b3399763c
-SHA1: af47c6bb7ed839248c4092aeb80ea2ebb112c6e9
-SHA256: d206d519dacdfa1be03de82ad7a76d2ee05a3b09437132baaa552cda6f57e7c8
