@@ -362,6 +362,23 @@ MD5sum: ee26033d76213365e7f14c1b3399763c
 SHA1: af47c6bb7ed839248c4092aeb80ea2ebb112c6e9
 SHA256: d206d519dacdfa1be03de82ad7a76d2ee05a3b09437132baaa552cda6f57e7c8
 
+Package: com.fivea.glyph
+Name: FiveA
+Description: 把状态栏的 5G+ 显示成 5Gᴀ，只在系统真实上报载波聚合时生效
+Maintainer: FiveA
+Author: FiveA
+Section: Tweaks
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 168
+Priority: optional
+Filename: debs/com.fivea.glyph_1.0.0_iphoneos-arm64.deb
+Size: 3914
+MD5sum: d7d6b2426a6ee9a7705f6d366e6d5c73
+SHA1: b9a40366d4608699bd238b492af265b46d6eb2f1
+SHA256: 6ea4c40d60be22d1cb5331a88cd827fb8aca0578d220b6e4642c9bbb0f698284
+
 Package: com.huayuarc.cputhermal
 Name: CPU 解除温控
 Author: Huayuarc
