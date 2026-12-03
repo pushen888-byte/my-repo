@@ -1,0 +1,7 @@
+Origin: 时间源
+Label: 时间源
+Suite: stable
+Codename: sileo
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: 时间源
